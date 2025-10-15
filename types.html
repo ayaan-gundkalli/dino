@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinosaur Types - DinoExplorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">DinoExplorer</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="types.html" class="nav-link active">Dinosaur Types</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="#" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Types of Dinosaurs</h1>
+            <p>Discover the incredible diversity of dinosaurs that once roamed our planet</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="dino-categories">
+            <div class="container">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="all">All Dinosaurs</button>
+                    <button class="tab-btn" data-category="carnivore">Carnivores</button>
+                    <button class="tab-btn" data-category="herbivore">Herbivores</button>
+                    <button class="tab-btn" data-category="omnivore">Omnivores</button>
+                </div>
+
+                <div class="dino-types-grid">
+                    <!-- Tyrannosaurus Rex -->
+                    <div class="dino-type-card carnivore" id="trex">
+                        <div class="dino-type-image trex-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Tyrannosaurus Rex</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet carnivore">Carnivore</span>
+                                <span class="dino-period">Late Cretaceous</span>
+                            </div>
+                            <p>The Tyrannosaurus Rex, often called T-Rex, was one of the largest meat-eating dinosaurs that ever lived. It had powerful jaws with 60 serrated teeth, some up to 8 inches long.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">40 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">9 tons</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Height</span>
+                                    <span class="stat-value">12 ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Triceratops -->
+                    <div class="dino-type-card herbivore" id="triceratops">
+                        <div class="dino-type-image triceratops-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Triceratops</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet herbivore">Herbivore</span>
+                                <span class="dino-period">Late Cretaceous</span>
+                            </div>
+                            <p>Triceratops is famous for its three horns and large bony frill. It was a herbivore that used its beak-like mouth to eat tough plants and likely used its horns for defense against predators.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">30 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">6 tons</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Horn Length</span>
+                                    <span class="stat-value">3 ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Velociraptor -->
+                    <div class="dino-type-card carnivore">
+                        <div class="dino-type-image velociraptor-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Velociraptor</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet carnivore">Carnivore</span>
+                                <span class="dino-period">Late Cretaceous</span>
+                            </div>
+                            <p>Contrary to popular depictions, Velociraptors were actually much smaller than shown in movies. They were feathered predators that hunted in packs and used their sharp claws to take down prey.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">6 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">33 lb</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Height</span>
+                                    <span class="stat-value">1.6 ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stegosaurus -->
+                    <div class="dino-type-card herbivore" id="stegosaurus">
+                        <div class="dino-type-image stegosaurus-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Stegosaurus</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet herbivore">Herbivore</span>
+                                <span class="dino-period">Late Jurassic</span>
+                            </div>
+                            <p>Stegosaurus is known for the distinctive plates along its back and the spikes on its tail. The plates may have been used for temperature regulation or display, while the tail spikes were defensive weapons.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">30 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">5 tons</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Plate Count</span>
+                                    <span class="stat-value">17</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Brachiosaurus -->
+                    <div class="dino-type-card herbivore">
+                        <div class="dino-type-image brachiosaurus-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Brachiosaurus</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet herbivore">Herbivore</span>
+                                <span class="dino-period">Late Jurassic</span>
+                            </div>
+                            <p>Brachiosaurus was one of the tallest and largest dinosaurs. Its long neck allowed it to reach vegetation high in trees that other herbivores couldn't access. It likely consumed up to 400 kg of plants daily.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">85 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">62 tons</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Height</span>
+                                    <span class="stat-value">43 ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Spinosaurus -->
+                    <div class="dino-type-card carnivore">
+                        <div class="dino-type-image spinosaurus-img"></div>
+                        <div class="dino-type-content">
+                            <h3>Spinosaurus</h3>
+                            <div class="dino-meta">
+                                <span class="dino-diet carnivore">Carnivore</span>
+                                <span class="dino-period">Cretaceous</span>
+                            </div>
+                            <p>Spinosaurus was larger than T-Rex and is believed to have been semi-aquatic. Its distinctive sail may have been used for display, temperature regulation, or as a fat storage area.</p>
+                            <div class="dino-stats">
+                                <div class="stat">
+                                    <span class="stat-label">Length</span>
+                                    <span class="stat-value">50 ft</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Weight</span>
+                                    <span class="stat-value">7 tons</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-label">Sail Height</span>
+                                    <span class="stat-value">7 ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dino-comparison">
+            <div class="container">
+                <h2>Dinosaur Size Comparison</h2>
+                <div class="comparison-chart">
+                    <div class="size-bar human">
+                        <div class="size-label">Human (6 ft)</div>
+                        <div class="size-visual"></div>
+                    </div>
+                    <div class="size-bar velociraptor">
+                        <div class="size-label">Velociraptor (6 ft)</div>
+                        <div class="size-visual"></div>
+                    </div>
+                    <div class="size-bar trex">
+                        <div class="size-label">T-Rex (40 ft)</div>
+                        <div class="size-visual"></div>
+                    </div>
+                    <div class="size-bar brachiosaurus">
+                        <div class="size-label">Brachiosaurus (85 ft)</div>
+                        <div class="size-visual"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>DinoExplorer</h3>
+                <p>Your educational portal to the prehistoric world of dinosaurs. Explore, learn, and discover!</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">t</a>
+                    <a href="#" aria-label="Instagram">i</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="types.html">Dinosaur Types</a></li>
+                    <li><a href="timeline.html">Timeline</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Dinosaur Facts</a></li>
+                    <li><a href="#">Paleontology News</a></li>
+                    <li><a href="#">Educational Materials</a></li>
+                    <li><a href="#">Museum Links</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Have questions about dinosaurs?</p>
+                <a href="contact.html" class="footer-btn">Get In Touch</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 DinoExplorer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="types.js"></script>
+</body>
+</html>

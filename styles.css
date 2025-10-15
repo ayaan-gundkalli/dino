@@ -1,0 +1,669 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c5530;
+    --secondary-color: #73a580;
+    --accent-color: #d4af37;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --text-color: #333;
+    --text-light: #6c757d;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--primary-color);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--accent-color);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--accent-color);
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 3px 0;
+    transition: var(--transition);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #4a7c59 100%);
+    color: white;
+    padding: 5rem 0;
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+.btn-primary:hover {
+    background-color: #c19b25;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: var(--primary-color);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dino-silhouette {
+    width: 100%;
+    height: 300px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M50,150 C70,130 90,120 110,120 C130,120 150,130 170,150 L170,170 L50,170 Z" fill="%23d4af37" opacity="0.7"/><path d="M60,150 C70,140 80,135 90,135 C100,135 110,140 120,150 L120,160 L60,160 Z" fill="%23d4af37" opacity="0.7"/><path d="M80,120 C90,110 100,105 110,105 C120,105 130,110 140,120 L140,130 L80,130 Z" fill="%23d4af37" opacity="0.7"/><circle cx="85" cy="100" r="10" fill="%23d4af37" opacity="0.7"/><circle cx="115" cy="100" r="10" fill="%23d4af37" opacity="0.7"/></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+/* Main Content */
+.main-content {
+    padding: 5rem 0;
+}
+
+.intro-section {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.intro-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.intro-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: var(--text-light);
+}
+
+.features-section {
+    background-color: var(--light-color);
+    padding: 4rem 0;
+    margin: 4rem 0;
+}
+
+.features-section h2 {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.popular-dinosaurs h2 {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.dino-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.dino-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.dino-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dino-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.t-rex {
+    background-color: #8b4513;
+    background-image: url('OIP\ \(1\).webp');
+}
+
+.triceratops {
+    background-color: #6b8e23;
+    background-image: url('dino1.webp');
+}
+
+.stegosaurus {
+    background-color: #a0522d;
+    background-image: url('Stegosaurus-26-4-1.webp');
+}
+
+.dino-card h3 {
+    padding: 1.5rem 1.5rem 0.5rem;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.dino-card p {
+    padding: 0 1.5rem 1.5rem;
+    color: var(--text-light);
+}
+
+.dino-link {
+    display: block;
+    padding: 1rem 1.5rem;
+    background-color: var(--secondary-color);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.dino-link:hover {
+    background-color: var(--primary-color);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 4rem 0 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.footer-section h3, .footer-section h4 {
+    margin-bottom: 1.5rem;
+    color: var(--accent-color);
+}
+
+.footer-section p {
+    margin-bottom: 1.5rem;
+    opacity: 0.8;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: var(--transition);
+}
+
+.footer-section ul li a:hover {
+    opacity: 1;
+    color: var(--accent-color);
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+.footer-btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.footer-btn:hover {
+    background-color: #c19b25;
+}
+
+.footer-bottom {
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--primary-color);
+        width: 100%;
+        text-align: center;
+        transition: var(--transition);
+        box-shadow: var(--shadow);
+        padding: 2rem 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 3rem 0;
+        min-height: 70vh;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .intro-section h2, .features-section h2, .popular-dinosaurs h2 {
+        font-size: 2rem;
+    }
+    
+    .dino-grid, .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== TYPES PAGE STYLES ===== */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #4a7c59 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Category Tabs */
+.category-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 0.8rem 1.5rem;
+    background: white;
+    border: 2px solid var(--secondary-color);
+    border-radius: 4px;
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.tab-btn:hover, .tab-btn.active {
+    background: var(--secondary-color);
+    color: white;
+}
+
+/* Dino Types Grid */
+.dino-types-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.dino-type-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    display: none;
+}
+
+.dino-type-card.active {
+    display: block;
+}
+
+.dino-type-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dino-type-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.trex-img {
+    background-color: #8b4513;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M50,150 C70,130 90,120 110,120 C130,120 150,130 170,150 L170,170 L50,170 Z" fill="%23555" opacity="0.7"/><path d="M60,150 C70,140 80,135 90,135 C100,135 110,140 120,150 L120,160 L60,160 Z" fill="%23555" opacity="0.7"/><path d="M80,120 C90,110 100,105 110,105 C120,105 130,110 140,120 L140,130 L80,130 Z" fill="%23555" opacity="0.7"/><circle cx="85" cy="100" r="10" fill="%23555" opacity="0.7"/><circle cx="115" cy="100" r="10" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.triceratops-img {
+    background-color: #6b8e23;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M80,150 C100,130 120,120 140,120 C160,120 180,130 200,150 L200,170 L80,170 Z" fill="%23555" opacity="0.7"/><path d="M90,150 C100,140 110,135 120,135 C130,135 140,140 150,150 L150,160 L90,160 Z" fill="%23555" opacity="0.7"/><path d="M50,120 C60,110 70,105 80,105 C90,105 100,110 110,120 L110,130 L50,130 Z" fill="%23555" opacity="0.7"/><circle cx="60" cy="100" r="10" fill="%23555" opacity="0.7"/><circle cx="90" cy="100" r="10" fill="%23555" opacity="0.7"/><path d="M40,80 C50,70 60,65 70,65 C80,65 90,70 100,80 L100,90 L40,90 Z" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.velociraptor-img {
+    background-color: #a0522d;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M60,150 C80,130 100,120 120,120 C140,120 160,130 180,150 L180,170 L60,170 Z" fill="%23555" opacity="0.7"/><path d="M70,150 C80,140 90,135 100,135 C110,135 120,140 130,150 L130,160 L70,160 Z" fill="%23555" opacity="0.7"/><path d="M90,120 C100,110 110,105 120,105 C130,105 140,110 150,120 L150,130 L90,130 Z" fill="%23555" opacity="0.7"/><circle cx="95" cy="100" r="8" fill="%23555" opacity="0.7"/><circle cx="125" cy="100" r="8" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.stegosaurus-img {
+    background-color: #a0522d;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M50,150 C70,130 90,120 110,120 C130,120 150,130 170,150 L170,170 L50,170 Z" fill="%23555" opacity="0.7"/><path d="M60,150 C70,140 80,135 90,135 C100,135 110,140 120,150 L120,160 L60,160 Z" fill="%23555" opacity="0.7"/><path d="M80,120 C90,110 100,105 110,105 C120,105 130,110 140,120 L140,130 L80,130 Z" fill="%23555" opacity="0.7"/><circle cx="85" cy="100" r="10" fill="%23555" opacity="0.7"/><circle cx="115" cy="100" r="10" fill="%23555" opacity="0.7"/><path d="M70,80 L80,70 L90,80 L100,70 L110,80 L120,70 L130,80 L140,70 L150,80 L150,90 L70,90 Z" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.brachiosaurus-img {
+    background-color: #8b4513;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M50,150 C70,130 90,120 110,120 C130,120 150,130 170,150 L170,170 L50,170 Z" fill="%23555" opacity="0.7"/><path d="M60,150 C70,140 80,135 90,135 C100,135 110,140 120,150 L120,160 L60,160 Z" fill="%23555" opacity="0.7"/><path d="M80,120 C90,110 100,105 110,105 C120,105 130,110 140,120 L140,130 L80,130 Z" fill="%23555" opacity="0.7"/><circle cx="85" cy="100" r="10" fill="%23555" opacity="0.7"/><circle cx="115" cy="100" r="10" fill="%23555" opacity="0.7"/><path d="M70,70 L80,60 L90,70 L100,60 L110,70 L120,60 L130,70 L140,60 L150,70 L150,80 L70,80 Z" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.spinosaurus-img {
+    background-color: #6b8e23;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path d="M50,150 C70,130 90,120 110,120 C130,120 150,130 170,150 L170,170 L50,170 Z" fill="%23555" opacity="0.7"/><path d="M60,150 C70,140 80,135 90,135 C100,135 110,140 120,150 L120,160 L60,160 Z" fill="%23555" opacity="0.7"/><path d="M80,120 C90,110 100,105 110,105 C120,105 130,110 140,120 L140,130 L80,130 Z" fill="%23555" opacity="0.7"/><circle cx="85" cy="100" r="10" fill="%23555" opacity="0.7"/><circle cx="115" cy="100" r="10" fill="%23555" opacity="0.7"/><path d="M70,70 L80,60 L90,70 L100,60 L110,70 L120,60 L130,70 L140,60 L150,70 L150,80 L70,80 Z" fill="%23555" opacity="0.7"/><path d="M80,50 L90,40 L100,50 L110,40 L120,50 L130,40 L140,50 L150,40 L160,50 L160,60 L80,60 Z" fill="%23555" opacity="0.7"/></svg>');
+}
+
+.dino-type-content {
+    padding: 1.5rem;
+}
+
+.dino-type-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.dino-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.dino-diet, .dino-period {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.dino-diet.carnivore {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.dino-diet.herbivore {
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.dino-diet.omnivore {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.dino-period {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.dino-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-bottom: 0.3rem;
+}
+
+.stat-value {
+    display: block;
+    font-weight:
+}
